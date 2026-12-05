@@ -1,0 +1,13 @@
+[settings]
+lockfile = true
+minimum_release_age = "1d"
+idiomatic_version_file_enable_tools = ["node"]
+
+[settings.ruby]
+compile = false
+
+[tools]
+java = "liberica-17.0.21.1+5"
+ruby = "3.3.14"
+yarn = "1.22.22"
+swiftlint = "0.65.1"

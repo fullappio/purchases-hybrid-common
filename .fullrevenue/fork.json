@@ -1,0 +1,17 @@
+{
+  "note": "Fork of RevenueCat's MIT SDK, maintained by FullRevenue (https://github.com/fullappio/fullrevenue), not affiliated with RevenueCat.",
+  "pipeline": "https://github.com/fullappio/fullrevenue/tree/main/scripts/forks",
+  "rules": "scripts/forks/rules/purchases-hybrid-common.json",
+  "rulesSha256": "899aea969d54d59d86a9f15b39af336f38b6965a35a1a015a04ce65eb486c9fa",
+  "upstream": {
+    "repo": "https://github.com/RevenueCat/purchases-hybrid-common",
+    "mergeBase": null
+  },
+  "apiHost": "https://up.vocostar.com",
+  "signingPublicKey": "BV5ZcomVqOAyW2IczQw/M3JI7zs9tvMb5vKiY1f6uWE=",
+  "publishes": [
+    "Static Maven repository https://maven.fullapp.io (Cloudflare R2 bucket fullrevenue-maven): io.fullapp.fullrevenue:purchases-hybrid-common, purchases-hybrid-common-ui, purchases-hybrid-common-store-galaxy (versions <upstream>-fullrevenue), depending on the forked io.fullapp.fullrevenue:purchases*",
+    "iOS (platform \"ios\", off): CocoaPods FullRevenuePurchasesHybridCommon(UI) and SPM tags <version>-fullrevenue once the iOS fork chain exists; until then wrappers use RevenueCat's stock PurchasesHybridCommon pods",
+    "npm (platform \"npm\", off): @fullrevenue/purchases-typescript-internal(-esm), @fullrevenue/purchases-js-hybrid-mappings"
+  ]
+}

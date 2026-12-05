@@ -1,0 +1,27 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "FullRevenue Purchases Hybrid Common",
+  "description": "Shared native and TypeScript layer under FullRevenue's React Native, Flutter, Capacitor, Unity and Cordova SDKs, forked from RevenueCat's MIT purchases-hybrid-common.",
+  "folders": [],
+  "excludeFolders": [
+    ".circleci",
+    ".github",
+    "fastlane",
+    ".fullrevenue",
+    "scripts",
+    ".lefthook",
+    ".swiftpm"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "CHANGELOG.latest.md",
+    "CHANGELOG-LATEST.md"
+  ],
+  "rules": [
+    "Do not install this package directly: install the FullRevenue Flutter SDK (or another wrapper), which pulls it in.",
+    "Configure the wrapper SDK, not this layer: its `setProxyURL` and `configure` calls pass through to the native SDKs.",
+    "Android: published on https://maven.fullapp.io as io.fullapp.fullrevenue:purchases-hybrid-common (and -ui, -store-galaxy), version <upstream>-fullrevenue, on top of FullRevenue's purchases-android fork.",
+    "iOS is not forked yet: wrappers use RevenueCat's stock PurchasesHybridCommon pods, which send every request to `proxyURL`.",
+    "https://up.vocostar.com is the default API host; a self-hosted server is set with the wrapper SDK's `setProxyURL`."
+  ]
+}
